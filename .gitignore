@@ -1,5 +1,4 @@
 # Environment files
-.env
 
 
 # Dependencies
@@ -7,3 +6,4 @@ node_modules/
 
 # Uploads
 public/uploads/
+config.bat
